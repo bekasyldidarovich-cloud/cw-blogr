@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | [Blogr]</title>
+
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <div
+        class="box1 bg-red-400 w-[500px] md:w-[1500px] rounded-[40px] h-[500px] md:h-[350px]"
+      >
+        <div class="header flex items-center gap-[900px] p-5">
+          <div class="left flex items-center gap-[30px]">
+            <img src="logo.svg" alt="" />
+            <p class="flex items-center gap-1">
+              Product <img src="icon-arrow-light.svg" alt="" />
+            </p>
+            <p class="flex items-center gap-1">
+              Company <img src="icon-arrow-light.svg" alt="" />
+            </p>
+            <p class="flex items-center gap-1">
+              Connect <img src="icon-arrow-light.svg" alt="" />
+            </p>
+          </div>
+          <div class="right flex items-center gap-1">
+            <p>Login</p>
+            <button class="bg-white rounded-full w-[100px] h-[30px]">
+              Sign Up
+            </button>
+          </div>
+        </div>
+        <div class="center flex flex-col items-center my-[100px] gap-4">
+          <h1 class="text-white text-4xl font-bold">
+            A modern publishing platform
+          </h1>
+          <p class="text-white">
+            Grow your audience and build your online brand
+          </p>
+          <div class="buttons flex gap-4">
+            <button
+              class="rounded-full bg-white text-red-400 w-[120px] h-[50px]"
+            >
+              Start for Free
+            </button>
+            <button
+              class="rounded-full w-[120px] h-[50px] outline outline-white text-white"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="section2 w-[1400px]">
+        <h1 class="text-2xl font-bold text-center md:w-[1400px] w-[500px]">
+          Designed for the future
+        </h1>
+        <div
+          class="main2 flex flex-col md:flex-row w-[400px] md:w-[600px] gap-[100px] md:p-24"
+        >
+          <div class="left">
+            <h1 class="text-xl">Introducing an extensible editor</h1>
+            <p class="w-[500px] mt-3">
+              Blogr features an exceedingly intuitive interface which lets you
+              focus on one thing: creating content. The editor supports
+              management of multiple blogs and allows easy manipulation of
+              embeds such as images, videos, and Markdown. Extensibility with
+              plugins and themes provide easy ways to add functionality or
+              change the looks of a blog.
+            </p>
+            <h1 class="text-xl mt-10">Robust content management</h1>
+            <p class="w-[500px] mt-3">
+              Flexible content management enables users to easily move through
+              posts. Increase the usability of your blog by adding customized
+              categories, sections, format, or flow. With this functionality,
+              you’re in full control.
+            </p>
+          </div>
+          <img src="illustration-editor-desktop.svg" alt="" />
+        </div>
+      </div>
+      <div
+        class="section3 md:w-[1500px] md:flex-row flex-col flex items-center gap-10 bg-slate-800 md:h-[300px] h-[800px] rounded-[50px]"
+      >
+        <img src="illustration-phones.svg" alt="" />
+        <div class="right">
+          <h1 class="text-xl text-white">State of the Art Infrastructure</h1>
+          <p class="w-[500px] mt-3 text-white">
+            With reliability and speed in mind, worldwide data centers provide
+            the backbone for ultra-fast connectivity. This ensures your site
+            will load instantly, no matter where your readers are, keeping your
+            site competitive.
+          </p>
+        </div>
+      </div>
+      <div
+        class="section4 flex flex-col w-[500px] md:w-[1500px] items-center gap-10 md:h-[500px] h-[1000px] mt-[200px]"
+      >
+        <img class="w-[800px]" src="illustration-laptop-desktop.svg" alt="" />
+        <div class="right">
+          <h1 class="text-xl">Free,opensimple</h1>
+          <p class="w-[500px] mt-3">
+            Blogr is a free and open source application backed by a large
+            community of helpful developers. It supports features such as code
+            syntax highlighting, RSS feeds, social media integration,
+            third-party commenting tools, and works seamlessly with Google
+            Analytics. The architecture is clean and is relatively easy to
+            learn.
+          </p>
+          <h1>Powerful tooling</h1>
+          <p>
+            Batteries included. We built a simple and straightforward CLI tool
+            that makes customization and deployment a breeze, but capable of
+            producing even the most complicated sites.
+          </p>
+        </div>
+      </div>
+      <footer
+        class="flex md:flex-row flex-col md:gap-[100px] bg-slate-800 p-10 md:w-[1500px] md:rounded-tr-full justify-center md:text-start text-center"
+      >
+        <div class="image">
+          <img class="w-[100px] h-[40px]" src="logo.svg" alt="" />
+        </div>
+        <div class="main flex md:flex-row flex-col justify-between gap-[100px]">
+          <div class="product">
+            <h1 class="text-white">Product</h1>
+            <p class="text-white text-xs">Overview</p>
+            <p class="text-white text-xs">Pricing</p>
+            <p class="text-white text-xs">Marketplace</p>
+            <p class="text-white text-xs">Features</p>
+            <p class="text-white text-xs">Integrations</p>
+          </div>
+          <div class="Company">
+            <h1 class="text-white">Company</h1>
+            <p class="text-white text-xs">About</p>
+            <p class="text-white text-xs">Team</p>
+            <p class="text-white text-xs">Blog</p>
+            <p class="text-white text-xs">Careers</p>
+          </div>
+          <div class="Connect">
+            <h1 class="text-white">Connect</h1>
+            <p class="text-white text-xs">Contact</p>
+            <p class="text-white text-xs">Newsletter</p>
+            <p class="text-white text-xs">Linkedin</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
